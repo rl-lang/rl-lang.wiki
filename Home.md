@@ -1,3 +1,4 @@
+<div align="center">
 <img src="https://raw.githubusercontent.com/MohamedGonem/rl-lang/main/logo.svg" width="200">
 
 # rl wiki
