@@ -4,6 +4,7 @@
 # rl wiki
 
 **rl** is a statically-typed interpreted language written in Rust with a clean syntax, a TUI REPL, and a growing standard library.
+</div>
 
 ```rl
 get println from std::display
