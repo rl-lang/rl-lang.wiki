@@ -41,7 +41,7 @@ concatenates any number of values into a single string
 ```rl
 get std::str::concat
 
-concat("hello", " ", "world") // "hello world"
+concat("hello", " ", "world") // hello world
 ```
 
 ### `contains(str, sub)`
@@ -101,7 +101,7 @@ joins an array into a string with delim between each element
 ```rl
 get std::str::join
 
-join(["a", "b", "c"], "-") // "a-b-c"
+join(["a", "b", "c"], "-") // a-b-c
 ```
 
 ### `pad_left(str, width, char)`
@@ -111,7 +111,7 @@ pads str on the left with char until the total length reaches width
 ```rl
 get std::str::pad_left
 
-pad_left("5", 3, '0') // "005"
+pad_left("5", 3, '0') // 005
 ```
 
 ### `pad_right(str, width, char)`
@@ -121,7 +121,7 @@ pads str on the right with char until the total length reaches width
 ```rl
 get std::str::pad_right
 
-pad_right("hi", 5, '.') // "hi..."
+pad_right("hi", 5, '.') // hi...
 ```
 
 ### `repeat(str, count)`
@@ -131,7 +131,7 @@ returns str repeated count times
 ```rl
 get std::str::repeat
 
-repeat("ab", 3) // "ababab"
+repeat("ab", 3) // ababab
 ```
 
 ### `replace(str, from, to)`
@@ -141,7 +141,7 @@ replaces all occurrences of from with to in str
 ```rl
 get std::str::replace
 
-replace("foo bar foo", "foo", "baz") // "baz bar baz"
+replace("foo bar foo", "foo", "baz") // baz bar baz
 ```
 
 ### `reverse(str)`
@@ -151,7 +151,7 @@ returns str with characters in reverse order
 ```rl
 get std::str::reverse
 
-reverse("hello") // "olleh"
+reverse("hello") // olleh
 ```
 
 ### `slice(str, start, end)`
@@ -161,7 +161,7 @@ returns a substring from start to end (exclusive)
 ```rl
 get std::str::slice
 
-slice("hello", 1, 4) // "ell"
+slice("hello", 1, 4) // ell
 ```
 
 ### `split(str, delim)`
@@ -191,7 +191,7 @@ returns str with all characters converted to lowercase
 ```rl
 get std::str::to_lower
 
-to_lower("HELLO") // "hello"
+to_lower("HELLO") // hello
 ```
 
 ### `to_upper(str)`
@@ -201,7 +201,7 @@ returns str with all characters converted to uppercase
 ```rl
 get std::str::to_upper
 
-to_upper("hello") // "HELLO"
+to_upper("hello") // HELLO
 ```
 
 ### `trim(str)`
@@ -211,7 +211,7 @@ removes leading and trailing whitespace from str
 ```rl
 get std::str::trim
 
-trim("  hi  ") // "hi"
+trim("  hi  ") // hi
 ```
 
 ### `trim_end(str)`
@@ -221,7 +221,7 @@ removes trailing whitespace from str
 ```rl
 get std::str::trim_end
 
-trim_end("hi  ") // "hi"
+trim_end("hi  ") // hi
 ```
 
 ### `trim_start(str)`
@@ -231,5 +231,15 @@ removes leading whitespace from str
 ```rl
 get std::str::trim_start
 
-trim_start("  hi") // "hi"
+trim_start("  hi") // hi
+```
+
+### `format(template, ...)`
+
+replaces each "{}" in template with the corresponding argument, in order
+
+```rl
+get std::str::format
+
+format("{} is {}", "age", 30) // age is 30
 ```
