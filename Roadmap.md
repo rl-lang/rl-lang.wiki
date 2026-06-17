@@ -27,8 +27,10 @@
 - [x] small roadmap
 
 ## v0.1.3 - current
+- [x] `std::path` - path_join, path_parent, path_filename, path_absolute
+- [x] `std::io`
 - [ ] higher-order array functions (`map`, `filter`, `reduce`, `any`, `all`, `find`, `sort_by`)
-- [ ] string interpolation
+- [x] string interpolation
 - [ ] bitwise operators (`&`, `|`, `^`, `~`, `<<`, `>>`)
 - [ ] tuples
 - [ ] `std::array::zip` (requires tuples)
@@ -42,10 +44,8 @@
 - [ ] structs (named fields, methods)
 - [ ] enums (ADTs)
 - [ ] `match` expression
-- [ ] optional chaining / null-safe access (`?.`)
 - [ ] `std::env` - environment variables, args
 - [ ] `std::process` - exec, pid, sleep
-- [ ] `std::path` - path_join, path_parent, path_filename, path_absolute
 - [ ] LSP: go-to-definition, rename, find references
 - [ ] `rl fmt` - formatter
 - [ ] package / module system
