@@ -65,13 +65,14 @@ rl new <name>      # create a new project
 
 | Page | Description |
 |------|-------------|
-| [[std-display]] | `print`, `println`, `len` |
-| [[std-io]] | `input`, `input(prompt)` |
+| [[std-display]] | `len` |
+| [[std-io]] | `input`, `input(prompt)`, `print`, `println` |
 | [[std-math]] | Math functions: trig, log, rounding, primes, etc. |
 | [[std-math-consts]] | Math constants: `PI()`, `E()`, `PHI()`, `TAU()`, etc. |
 | [[std-array]] | Array manipulation: push, pop, sort, slice, etc. |
 | [[std-str]] | String manipulation: split, join, trim, replace, etc. |
 | [[std-types]] | Type conversion and inspection: `to_int`, `is_bool`, etc. |
+| [[std-path]] | Path std |
 
 ---
 
