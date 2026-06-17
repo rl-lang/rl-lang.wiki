@@ -73,6 +73,7 @@ rl new <name>      # create a new project
 | [[std-str]] | String manipulation: split, join, trim, replace, etc. |
 | [[std-types]] | Type conversion and inspection: `to_int`, `is_bool`, etc. |
 | [[std-path]] | Path std |
+| [[std-fs]] | Fs std |
 
 ---
 
