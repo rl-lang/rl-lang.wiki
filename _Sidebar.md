@@ -24,6 +24,7 @@
 - [[std-str]]
 - [[std-types]]
 - [[std-path]]
+- [[std-fs]]
 
 **Road Map**
 - [[roadmap]]
