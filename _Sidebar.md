@@ -23,3 +23,4 @@
 - [[std-array]]
 - [[std-str]]
 - [[std-types]]
+- [[std-path]]
