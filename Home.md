@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/MohamedGonem/rl-lang/dev/logo.svg" width="200">
+<img src="https://raw.githubusercontent.com/MohamedGonem/rl-lang/dev/logo-circle.svg" width="200">
 
 # rl wiki
 
