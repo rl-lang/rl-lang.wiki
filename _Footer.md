@@ -1,1 +1,1 @@
-[GitHub](https://github.com/MohamedGonem/rl-lang) · [Issues](https://github.com/MohamedGonem/rl-lang/issues) · [VS Code Extension](https://github.com/MohamedGonem/vscode-rl) · [Tree-sitter Grammar](https://github.com/MohamedGonem/tree-sitter-rl)
+[GitHub](https://github.com/rl-lang/rl-lang) · [Issues](https://github.com/rl-lang/rl-lang/issues) · [VS Code Extension](https://github.com/rl-lang/vscode-rl) · [Tree-sitter Grammar](https://github.com/rl-lang/tree-sitter-rl)
