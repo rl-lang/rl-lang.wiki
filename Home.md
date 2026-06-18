@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/MohamedGonem/rl-lang/dev/logo-circle.svg" width="200">
+<img src="https://raw.githubusercontent.com/rl-lang/rl-lang/dev/logo-circle.svg" width="200">
 
 # rl wiki
 
@@ -19,7 +19,7 @@ println(is_prime(97))    // true
 
 **From source**
 ```bash
-git clone https://github.com/MohamedGonem/rl-lang
+git clone https://github.com/rl-lang/rl-lang
 cd rl-lang
 cargo build --release
 ```
@@ -81,12 +81,12 @@ rl new <name>      # create a new project
 
 | Editor | Link |
 |--------|------|
-| VS Code | [vscode-rl](https://github.com/MohamedGonem/vscode-rl) — syntax highlighting |
-| Neovim / Helix / Zed | [tree-sitter-rl](https://github.com/MohamedGonem/tree-sitter-rl) — Tree-sitter grammar |
+| VS Code | [vscode-rl](https://github.com/rl-lang/vscode-rl) — syntax highlighting |
+| Neovim / Helix / Zed | [tree-sitter-rl](https://github.com/rl-lang/tree-sitter-rl) — Tree-sitter grammar |
 
 ---
 
 ## Resources
 
-- [GitHub Repository](https://github.com/MohamedGonem/rl-lang)
-- [Report an Issue](https://github.com/MohamedGonem/rl-lang/issues)
+- [GitHub Repository](https://github.com/rl-lang/rl-lang)
+- [Report an Issue](https://github.com/rl-lang/rl-lang/issues)
