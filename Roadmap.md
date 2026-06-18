@@ -29,7 +29,7 @@
 - [x] `std::io`
 - [x] string interpolation
 
-### v0.1.4 — current
+### v0.1.4 - current
 
 - [ ] HOF array (`map`, `filter`, `reduce`, `sort_by`, `any`, `all`, `find`)
 - [ ] `if` collapse (merge `ConditionalBranch` + `Conditional` into one AST node)
