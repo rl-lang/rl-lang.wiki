@@ -223,3 +223,113 @@ get std::array::arr_unique
 
 arr_unique([1, 2, 2, 3, 1]) // [1, 2, 3]
 ```
+
+### `len(x)`
+
+length of string or array
+
+```rl
+get std::display::len
+
+len("hello") // 5
+```
+
+### `arr_all(arr, fn)`
+
+true if every element satisfies the predicate
+
+```rl
+get std::array::arr_all
+
+arr_all([2, 4, 6], fn(int x) -> bool { return mod(x, 2) == 0 }) // true
+```
+
+### `arr_any(arr, fn)`
+
+true if at least one element satisfies the predicate
+
+```rl
+get std::array::arr_any
+
+arr_any([1, 2, 3], fn(int x) -> bool { return x > 2 }) // true
+```
+
+### `arr_filter(arr, fn)`
+
+returns a new array containing only elements where the predicate returns true
+
+```rl
+get std::array::arr_filter
+
+arr_filter([1, 2, 3, 4], fn(int x) -> bool { return x > 2 }) // [3, 4]
+```
+
+### `arr_find(arr, fn)`
+
+returns the first element where the predicate returns true, or null if none match
+
+```rl
+get std::array::arr_find
+
+arr_find([1, 2, 3, 4], fn(int x) -> bool { return x > 2 }) // 3
+```
+
+### `arr_find_index(arr, fn)`
+
+returns the index of the first element where the predicate returns true, or -1 if none match
+
+```rl
+get std::array::arr_find_index
+
+arr_find_index([10, 20, 30], fn(int x) -> bool { return x == 20 }) // 1
+```
+
+### `arr_flat_map(arr, fn)`
+
+maps each element to an array via the callback then flattens the results one level
+
+```rl
+get std::array::arr_flat_map
+
+arr_flat_map([1, 2, 3], fn(int x) -> arr[int] { return [x, x * 10] }) // [1, 10, 2, 20, 3, 30]
+```
+
+### `arr_for_each(arr, fn)`
+
+calls the callback on every element for side effects, returns null
+
+```rl
+get std::array::arr_for_each
+
+arr_for_each([1, 2, 3], fn(int x) { println(x) })
+```
+
+### `arr_map(arr, fn)`
+
+returns a new array with each element transformed by the callback
+
+```rl
+get std::array::arr_map
+
+arr_map([1, 2, 3], fn(int x) -> int { return x * 2 }) // [2, 4, 6]
+```
+
+### `arr_reduce(arr, fn, initial)`
+
+folds the array into a single value using the callback and a starting accumulator
+
+```rl
+get std::array::arr_reduce
+
+arr_reduce([1, 2, 3, 4], fn(int acc, int x) -> int { return acc + x }, 0) // 10
+```
+
+### `arr_sort_by(arr, fn)`
+
+sorts the array using a comparator callback that returns -1, 0, or 1
+
+```rl
+get std::array::arr_sort_by
+
+arr_sort_by([3, 1, 2], fn(int a, int b) -> int { return a - b }) // [1, 2, 3]
+```
