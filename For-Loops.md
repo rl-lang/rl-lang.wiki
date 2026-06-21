@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## for loops
+# For Loops
 
 C-style for loop: `for [<type> <var> = <init>, <condition>, <increment>] { }`
 
