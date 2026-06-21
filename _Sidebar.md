@@ -51,7 +51,6 @@
 <details>
 <summary><b>Standard Library</b></summary>
 
-- [[std-display]]
 - [[std-io]]
 - [[std-math]]
 - [[std-math-consts]]
