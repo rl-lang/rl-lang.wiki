@@ -1,10 +1,9 @@
-# rl stdlib reference
 
-## std::fs
+# std::fs
 
 functions for working with the filesystem
 
-### `copy_file(src, dst)`
+## `copy_file(src, dst)`
 
 copies a file from src to dst, returns the number of bytes copied
 
@@ -14,7 +13,7 @@ get std::fs::copy_file
 copy_file("a.txt", "b.txt") // 1024
 ```
 
-### `file_modified(path)`
+## `file_modified(path)`
 
 returns the last modification time of the file as a unix timestamp (seconds since epoch)
 
@@ -24,7 +23,7 @@ get std::fs::file_modified
 file_modified("./Cargo.toml") // 1750000000
 ```
 
-### `file_size(path)`
+## `file_size(path)`
 
 returns the size of the file in bytes
 
@@ -34,7 +33,7 @@ get std::fs::file_size
 file_size("./Cargo.toml") // 215
 ```
 
-### `list_dir(path)`
+## `list_dir(path)`
 
 returns an array of paths for the entries in the directory
 
@@ -44,7 +43,7 @@ get std::fs::list_dir
 list_dir("./src") // ["./src/main.rl", "./src/html_tags"]
 ```
 
-### `mkdir(path)`
+## `mkdir(path)`
 
 creates a directory, fails if the parent directory does not exist
 
@@ -54,7 +53,7 @@ get std::fs::mkdir
 mkdir("./build")
 ```
 
-### `mkdir_all(path)`
+## `mkdir_all(path)`
 
 creates a directory along with any missing parent directories
 
@@ -64,7 +63,7 @@ get std::fs::mkdir_all
 mkdir_all("./build/assets/css")
 ```
 
-### `move_file(src, dst)`
+## `move_file(src, dst)`
 
 moves a file from src to dst
 
@@ -74,7 +73,7 @@ get std::fs::move_file
 move_file("/tmp/a.txt", "/tmp/b.txt")
 ```
 
-### `rename_file(path, new_name)`
+## `rename_file(path, new_name)`
 
 renames a file, keeping it in its current directory, and returns the new path
 
@@ -84,7 +83,7 @@ get std::fs::rename_file
 rename_file("/usr/bin/rl", "rl-old") // "/usr/bin/rl-old"
 ```
 
-### `rmdir(path)`
+## `rmdir(path)`
 
 removes an empty directory, fails if it is not empty
 
@@ -94,7 +93,7 @@ get std::fs::rmdir
 rmdir("./build")
 ```
 
-### `rmdir_all(path)`
+## `rmdir_all(path)`
 
 removes a directory and all of its contents recursively
 
@@ -104,7 +103,7 @@ get std::fs::rmdir_all
 rmdir_all("./build")
 ```
 
-### `temp_dir()`
+## `temp_dir()`
 
 returns the path of the system's temporary directory
 
@@ -113,3 +112,4 @@ get std::fs::temp_dir
 
 temp_dir() // "/tmp"
 ```
+
