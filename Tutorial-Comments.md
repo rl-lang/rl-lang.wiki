@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 1. comments
+# 1. Comments
 
 single-line comments start with `//`, everything after is ignored
 
