@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 6. operators
+# 6. Operators
 
 arithmetic (`+ - * /`), grouping with `()` controls order
 
