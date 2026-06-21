@@ -14,7 +14,7 @@
 - [[Imports]]
 - [[Comments]]
 - [[Null]]
-- [[Entry-Point]]
+- [[Entry-Points]]
 
 **Standard Library**
 - [[std-display]]
