@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## entry points
+# Entry points
 
 source files work as scripts when no entry function is present
 
