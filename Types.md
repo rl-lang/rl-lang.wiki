@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## types
+# Types
 
 rl is statically typed every variable has a declared type
 
