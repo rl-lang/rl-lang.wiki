@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 7. control flow
+# 7. Control Flow
 
 `if` / `else if` / `else` branch on conditions
 
