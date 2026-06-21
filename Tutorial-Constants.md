@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 3. constants
+# 3. Constants
 
 declare an immutable value with `CONST <type> <name> = <value>`, convention is UPPER_CASE
 
