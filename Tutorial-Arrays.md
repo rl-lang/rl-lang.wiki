@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 5. arrays
+# 5. Arrays
 
 typed, zero-indexed, mutable — declare with `dec arr[<type>] <name> = [<items>]`
 
