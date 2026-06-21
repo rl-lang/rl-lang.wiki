@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 2. variables
+# 2. Variables
 
 declare a mutable variable with `dec <type> <name> = <value>`
 
