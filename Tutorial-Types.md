@@ -34,4 +34,4 @@ println(to_oct(8)) // "10"
 
 ---
 
-[<- Previous: Types](Tutorial-Types) · [Tutorial](Tutorial) · [Next: Arrays ->](Tutorial-Arrays)
+[<- Previous: Constants](Tutorial-Constants) · [Tutorial](Tutorial) · [Next: Arrays ->](Tutorial-Arrays)
