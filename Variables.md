@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## variables
+# Variables
 
 declare a mutable variable with `dec <type> <name> = <value>`
 
