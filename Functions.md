@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## functions
+# Functions
 
 declare a function with `fn <name>(<type> <param>, ...) { <body> }`
 
