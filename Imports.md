@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## imports
+# Imports
 
 import a single stdlib function with `get std::<module>::<function>`
 
