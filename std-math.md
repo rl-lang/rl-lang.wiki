@@ -1,10 +1,8 @@
-# rl stdlib reference
-
-## std::math
+# std::math
 
 functions for math
 
-### `abs(number)`
+## `abs(number)`
 
 returns the absolute value of number
 
@@ -15,7 +13,7 @@ dec int x = -1
 x.abs() // 1
 ```
 
-### `acos(x)`
+## `acos(x)`
 
 arc cosine of x in radians
 
@@ -25,7 +23,7 @@ get std::math::acos
 acos(1.0) // 0.0
 ```
 
-### `asin(x)`
+## `asin(x)`
 
 arc sine of x in radians
 
@@ -35,7 +33,7 @@ get std::math::asin
 asin(1.0) // 1.5707...
 ```
 
-### `atan(x)`
+## `atan(x)`
 
 arc tangent of x in radians
 
@@ -45,7 +43,7 @@ get std::math::atan
 atan(1.0) // 0.7853...
 ```
 
-### `atan2(a, b)`
+## `atan2(a, b)`
 
 arc tangent of a/b using signs to determine quadrant
 
@@ -55,7 +53,7 @@ get std::math::atan2
 atan2(1.0, 1.0) // 0.7853...
 ```
 
-### `ceil(x)`
+## `ceil(x)`
 
 smallest integer greater than or equal to x
 
@@ -65,7 +63,7 @@ get std::math::ceil
 ceil(2.12) // 3.0
 ```
 
-### `clamp(x, min, max)`
+## `clamp(x, min, max)`
 
 clamps x between min and max, returning min if x < min, max if x > max
 
@@ -75,7 +73,7 @@ get std::math::clamp
 clamp(12, 15, 20) // 15
 ```
 
-### `cos(x)`
+## `cos(x)`
 
 cosine of x in radians
 
@@ -85,7 +83,7 @@ get std::math::cos
 cos(0.0) // 1.0
 ```
 
-### `degrees(x)`
+## `degrees(x)`
 
 convert radians to degrees
 
@@ -95,7 +93,7 @@ get std::math::degrees
 degrees(3.14159) // 180.0
 ```
 
-### `exp(x)`
+## `exp(x)`
 
 e raised to the power x
 
@@ -105,7 +103,7 @@ get std::math::exp
 exp(1.0) // 2.718...
 ```
 
-### `factorial(x)`
+## `factorial(x)`
 
 product of all integers from 1 to x
 
@@ -115,7 +113,7 @@ get std::math::factorial
 factorial(5) // 120
 ```
 
-### `fibonacci(x)`
+## `fibonacci(x)`
 
 xth fibonacci number
 
@@ -125,7 +123,7 @@ get std::math::fibonacci
 fibonacci(7) // 13
 ```
 
-### `floor(x)`
+## `floor(x)`
 
 largest integer less than or equal to x
 
@@ -135,7 +133,7 @@ get std::math::floor
 floor(1.23) // 1.0
 ```
 
-### `gcd(a, b)`
+## `gcd(a, b)`
 
 greatest common divisor of a and b
 
@@ -145,7 +143,7 @@ get std::math::gcd
 gcd(12, 8) // 4
 ```
 
-### `hypot(a, b)`
+## `hypot(a, b)`
 
 length of the hypotenuse given two sides: √(a² + b²)
 
@@ -155,7 +153,7 @@ get std::math::hypot
 hypot(3.0, 4.0) // 5.0
 ```
 
-### `is_prime(x)`
+## `is_prime(x)`
 
 true if x is a prime number
 
@@ -165,7 +163,7 @@ get std::math::is_prime
 is_prime(7) // true
 ```
 
-### `lcm(a, b)`
+## `lcm(a, b)`
 
 least common multiple of a and b
 
@@ -175,7 +173,7 @@ get std::math::lcm
 lcm(4, 6) // 12
 ```
 
-### `lerp(x, y, t)`
+## `lerp(x, y, t)`
 
 linear interpolation between x and y by factor t
 
@@ -185,7 +183,7 @@ get std::math::lerp
 lerp(0.0, 10.0, 0.5) // 5.0
 ```
 
-### `log(x, base)`
+## `log(x, base)`
 
 logarithm of x in the given base
 
@@ -195,7 +193,7 @@ get std::math::log
 log(100.0, 10.0) // 2.0
 ```
 
-### `log2(x)`
+## `log2(x)`
 
 base-2 logarithm of x
 
@@ -205,7 +203,7 @@ get std::math::log2
 log2(8.0) // 3.0
 ```
 
-### `log10(x)`
+## `log10(x)`
 
 base-10 logarithm of x
 
@@ -215,7 +213,7 @@ get std::math::log10
 log10(1000.0) // 3.0
 ```
 
-### `map_range(x, in_min, in_max, out_min, out_max)`
+## `map_range(x, in_min, in_max, out_min, out_max)`
 
 re-map x from one range to another
 
@@ -225,7 +223,7 @@ get std::math::map_range
 map_range(5.0, 0.0, 10.0, 0.0, 100.0) // 50.0
 ```
 
-### `max(a, b)`
+## `max(a, b)`
 
 returns the larger of a and b
 
@@ -235,7 +233,7 @@ get std::math::max
 max(4, 6) // 6
 ```
 
-### `min(a, b)`
+## `min(a, b)`
 
 returns the smaller of a and b
 
@@ -245,7 +243,7 @@ get std::math::min
 min(4, 6) // 4
 ```
 
-### `mod(a, b)`
+## `mod(a, b)`
 
 remainder of a divided by b
 
@@ -255,7 +253,7 @@ get std::math::mod
 mod(10, 3) // 1
 ```
 
-### `pow(a, b)`
+## `pow(a, b)`
 
 raises a to the power of b
 
@@ -265,7 +263,7 @@ get std::math::pow
 pow(2, 2) // 4.0
 ```
 
-### `radians(x)`
+## `radians(x)`
 
 convert degrees to radians
 
@@ -275,7 +273,7 @@ get std::math::radians
 radians(180.0) // 3.14159...
 ```
 
-### `round(x)`
+## `round(x)`
 
 rounds x to the nearest integer
 
@@ -285,7 +283,7 @@ get std::math::round
 round(2.2) // 2.0
 ```
 
-### `sign(x)`
+## `sign(x)`
 
 returns -1, 0, or 1 based on the sign of x
 
@@ -295,7 +293,7 @@ get std::math::sign
 sign(-5) // -1
 ```
 
-### `sin(x)`
+## `sin(x)`
 
 sine of x in radians
 
@@ -305,7 +303,7 @@ get std::math::sin
 sin(0.0) // 0.0
 ```
 
-### `sqrt(x)`
+## `sqrt(x)`
 
 square root of x
 
@@ -315,7 +313,7 @@ get std::math::sqrt
 sqrt(4) // 2.0
 ```
 
-### `tan(x)`
+## `tan(x)`
 
 tangent of x in radians
 
