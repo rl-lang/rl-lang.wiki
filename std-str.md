@@ -1,10 +1,8 @@
-# rl stdlib reference
-
-## std::str
+# std::str
 
 functions for string manipulation
 
-### `bytes(str)`
+## `bytes(str)`
 
 returns an int array of the UTF-8 byte values of each character
 
@@ -14,7 +12,7 @@ get std::str::bytes
 bytes("hi") // [104, 105]
 ```
 
-### `char_at(str, index)`
+## `char_at(str, index)`
 
 returns the character at the given index
 
@@ -24,7 +22,7 @@ get std::str::char_at
 char_at("hello", 1) // 'e'
 ```
 
-### `chars(str)`
+## `chars(str)`
 
 returns a char array of each character in the string
 
@@ -34,7 +32,7 @@ get std::str::chars
 chars("hi") // ['h', 'i']
 ```
 
-### `concat(a, b, ...)`
+## `concat(a, b, ...)`
 
 concatenates any number of values into a single string
 
@@ -44,7 +42,7 @@ get std::str::concat
 concat("hello", " ", "world") // hello world
 ```
 
-### `contains(str, sub)`
+## `contains(str, sub)`
 
 true if str contains the substring sub
 
@@ -54,7 +52,7 @@ get std::str::contains
 contains("hello", "ell") // true
 ```
 
-### `count(str, sub)`
+## `count(str, sub)`
 
 returns the number of non-overlapping occurrences of sub in str
 
@@ -64,7 +62,7 @@ get std::str::count
 count("banana", "an") // 2
 ```
 
-### `ends_with(str, sub)`
+## `ends_with(str, sub)`
 
 true if str ends with sub
 
@@ -74,7 +72,7 @@ get std::str::ends_with
 ends_with("hello", "lo") // true
 ```
 
-### `index_of(str, sub)`
+## `index_of(str, sub)`
 
 returns the character index of the first occurrence of sub, or -1 if not found
 
@@ -84,7 +82,7 @@ get std::str::index_of
 index_of("hello", "ll") // 2
 ```
 
-### `is_empty(str)`
+## `is_empty(str)`
 
 true if the string has no characters
 
@@ -94,7 +92,7 @@ get std::str::is_empty
 is_empty("") // true
 ```
 
-### `join(arr, delim)`
+## `join(arr, delim)`
 
 joins an array into a string with delim between each element
 
@@ -104,7 +102,7 @@ get std::str::join
 join(["a", "b", "c"], "-") // a-b-c
 ```
 
-### `pad_left(str, width, char)`
+## `pad_left(str, width, char)`
 
 pads str on the left with char until the total length reaches width
 
@@ -114,7 +112,7 @@ get std::str::pad_left
 pad_left("5", 3, '0') // 005
 ```
 
-### `pad_right(str, width, char)`
+## `pad_right(str, width, char)`
 
 pads str on the right with char until the total length reaches width
 
@@ -124,7 +122,7 @@ get std::str::pad_right
 pad_right("hi", 5, '.') // hi...
 ```
 
-### `repeat(str, count)`
+## `repeat(str, count)`
 
 returns str repeated count times
 
@@ -134,7 +132,7 @@ get std::str::repeat
 repeat("ab", 3) // ababab
 ```
 
-### `replace(str, from, to)`
+## `replace(str, from, to)`
 
 replaces all occurrences of from with to in str
 
@@ -144,7 +142,7 @@ get std::str::replace
 replace("foo bar foo", "foo", "baz") // baz bar baz
 ```
 
-### `reverse(str)`
+## `reverse(str)`
 
 returns str with characters in reverse order
 
@@ -154,7 +152,7 @@ get std::str::reverse
 reverse("hello") // olleh
 ```
 
-### `slice(str, start, end)`
+## `slice(str, start, end)`
 
 returns a substring from start to end (exclusive)
 
@@ -164,7 +162,7 @@ get std::str::slice
 slice("hello", 1, 4) // ell
 ```
 
-### `split(str, delim)`
+## `split(str, delim)`
 
 splits str by delim and returns a string array
 
@@ -174,7 +172,7 @@ get std::str::split
 split("a,b,c", ",") // ["a", "b", "c"]
 ```
 
-### `starts_with(str, sub)`
+## `starts_with(str, sub)`
 
 true if str starts with sub
 
@@ -184,7 +182,7 @@ get std::str::starts_with
 starts_with("hello", "he") // true
 ```
 
-### `to_lower(str)`
+## `to_lower(str)`
 
 returns str with all characters converted to lowercase
 
@@ -194,7 +192,7 @@ get std::str::to_lower
 to_lower("HELLO") // hello
 ```
 
-### `to_upper(str)`
+## `to_upper(str)`
 
 returns str with all characters converted to uppercase
 
@@ -204,7 +202,7 @@ get std::str::to_upper
 to_upper("hello") // HELLO
 ```
 
-### `trim(str)`
+## `trim(str)`
 
 removes leading and trailing whitespace from str
 
@@ -214,7 +212,7 @@ get std::str::trim
 trim("  hi  ") // hi
 ```
 
-### `trim_end(str)`
+## `trim_end(str)`
 
 removes trailing whitespace from str
 
@@ -224,7 +222,7 @@ get std::str::trim_end
 trim_end("hi  ") // hi
 ```
 
-### `trim_start(str)`
+## `trim_start(str)`
 
 removes leading whitespace from str
 
@@ -234,7 +232,7 @@ get std::str::trim_start
 trim_start("  hi") // hi
 ```
 
-### `format(template, ...)`
+## `format(template, ...)`
 
 replaces each "{}" in template with the corresponding argument, in order
 
