@@ -229,7 +229,7 @@ arr_unique([1, 2, 2, 3, 1]) // [1, 2, 3]
 length of string or array
 
 ```rl
-get std::display::len
+get std::array::len
 
 len("hello") // 5
 ```
