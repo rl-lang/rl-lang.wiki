@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## operators
+# Operators
 
 arithmetic: `+`, `-`, `*`, `/`
 
