@@ -1,5 +1,8 @@
 ## rl wiki
 
+**Tutorial**
+- [[Tutorial]]
+
 **Language**
 - [[Home]]
 - [[Types]]
