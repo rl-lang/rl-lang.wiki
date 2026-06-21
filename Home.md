@@ -58,6 +58,7 @@ rl new <name>      # create a new project
 | [[Imports]] | Importing from stdlib and local files |
 | [[Comments]] | Single-line comments |
 | [[Null]] | The null value |
+| [[Entry-Points]] | Entry points |
 
 ---
 
@@ -74,6 +75,7 @@ rl new <name>      # create a new project
 | [[std-types]] | Type conversion and inspection: `to_int`, `is_bool`, etc. |
 | [[std-path]] | Path std |
 | [[std-fs]] | Fs std |
+| [[std-random]] | random std |
 
 ---
 
