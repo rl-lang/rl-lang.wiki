@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## lambdas
+# Lambdas
 
 lambdas are anonymous functions defined inline with `fn(<type> <param>, ...) { <body> }`
 
