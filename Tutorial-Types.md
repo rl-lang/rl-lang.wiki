@@ -1,6 +1,4 @@
-# rl tutorial
-
-## 4. types
+# 4. Types
 
 rl is statically typed: `int`, `float`, `bool`, `string`, `char`
 
