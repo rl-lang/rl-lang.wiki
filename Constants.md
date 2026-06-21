@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## constants
+# Constants
 
 declare a constant with `CONST <type> <name> = <value>` but it cannot be reassigned, convention is UPPER_CASE (but anything works)
 
