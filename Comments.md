@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## comments
+# Comments
 
 single-line comments start with `//` everything after is ignored
 
