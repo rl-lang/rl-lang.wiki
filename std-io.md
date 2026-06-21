@@ -1,10 +1,8 @@
-# rl stdlib reference
-
-## std::io
+# std::io
 
 functions for input and output
 
-### `read()`
+## `read()`
 
 read a line from stdin
 
@@ -14,7 +12,7 @@ get std::io::read
 dec str name = read()
 ```
 
-### `read(prompt)`
+## `read(prompt)`
 
 prints prompt and reads a line from stdin
 
@@ -24,7 +22,7 @@ get std::io::read
 dec str name = read("enter your name: ")
 ```
 
-### `read_int()`
+## `read_int()`
 
 read a line from stdin then parses to integer
 
@@ -34,7 +32,7 @@ get std::io::read_int
 dec int age = read()
 ```
 
-### `read_int(prompt)`
+## `read_int(prompt)`
 
 prints prompt and reads a line from stdin then parses to integer
 
@@ -44,7 +42,7 @@ get std::io::read_int
 dec int age = read_float("enter your age: ")
 ```
 
-### `read_float()`
+## `read_float()`
 
 read a line from stdin then parses to float
 
@@ -54,7 +52,7 @@ get std::io::read_float
 dec float pi = read_float()
 ```
 
-### `read_float(prompt)`
+## `read_float(prompt)`
 
 prints prompt and reads a line from stdin then parses to float
 
@@ -64,7 +62,7 @@ get std::io::read_float
 dec float pi = read_float("enter your pi: ")
 ```
 
-### `append_file(path, content)`
+## `append_file(path, content)`
 
 appends content to a file creating it if it does not exist
 
@@ -74,7 +72,7 @@ get std::io::append_file
 append_file("info.txt", "name: Mohamed")
 ```
 
-### `delete_file(path)`
+## `delete_file(path)`
 
 deletes a file at the given path
 
@@ -84,7 +82,7 @@ get std::io::delete_file
 delete_file("info.txt")
 ```
 
-### `read_file(path)`
+## `read_file(path)`
 
 reads the entire contents of a file as a string
 
@@ -94,7 +92,7 @@ get std::io::read_file
 dec string data = read_file("backup_info.txt")
 ```
 
-### `read_lines(path)`
+## `read_lines(path)`
 
 reads a file and returns its lines as an array of strings
 
@@ -104,7 +102,7 @@ get std::io::read_lines
 dec arr[string] data = read_lines("index.html")
 ```
 
-### `write_file(path, contents)`
+## `write_file(path, contents)`
 
 writes content to a file overwriting it if it already exists
 
@@ -114,7 +112,7 @@ get std::io::write_file
 write_file("index.html", "<p>hello \"Mohamed\"</p>")
 ```
 
-### `print(x)`
+## `print(x)`
 
 print without newline
 
@@ -124,7 +122,7 @@ get std::io::print
 print("hello")
 ```
 
-### `println(x)`
+## `println(x)`
 
 print with newline
 
@@ -134,7 +132,7 @@ get std::io:println
 println("hello")
 ```
 
-### `eprint(string)`
+## `eprint(string)`
 
 halts evaluation with an error containing the given message
 
