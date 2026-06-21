@@ -24,4 +24,4 @@ count /= 3 // 3
 
 ---
 
-[<- Previous: Variables](Tutorial-Comments) · [Tutorial](Tutorial) · [Next: Types ->](Tutorial-Constants)
+[<- Previous: Comments](Tutorial-Comments) · [Tutorial](Tutorial) · [Next: Constants ->](Tutorial-Constants)
