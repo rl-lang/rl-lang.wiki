@@ -1,5 +1,3 @@
-# rl tutorial
-
 # 18. std::path
 
 <!-- TODO: body content -->
