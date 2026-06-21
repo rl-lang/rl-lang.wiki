@@ -41,6 +41,12 @@ rl new <name>      # create a new project
 
 ---
 
+## New to rl?
+
+Start with the [[Tutorial]] - a step-by-step walkthrough of every language feature and stdlib module, in order.
+
+---
+
 ## Language Concepts
 
 | Page | Description |
