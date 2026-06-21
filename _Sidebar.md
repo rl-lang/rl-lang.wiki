@@ -14,6 +14,7 @@
 - [[Imports]]
 - [[Comments]]
 - [[Null]]
+- [[Entry-Point]]
 
 **Standard Library**
 - [[std-display]]
@@ -25,6 +26,7 @@
 - [[std-types]]
 - [[std-path]]
 - [[std-fs]]
+- [[std-random]]
 
 **Road Map**
 - [[roadmap]]
