@@ -31,9 +31,9 @@
 
 ### v0.1.4 - current
 
-- [ ] HOF array (`map`, `filter`, `reduce`, `sort_by`, `any`, `all`, `find`)
-- [ ] `if` collapse (merge `ConditionalBranch` + `Conditional` into one AST node)
-- [ ] `random` stdlib (`rand_int`, `rand_float`, `rand_bool`, `rand_choice`, `shuffle`)
+- [x] HOF array (`map`, `filter`, `reduce`, `sort_by`, `any`, `all`, `find`)
+- [x] `if` collapse (merge `ConditionalBranch` + `Conditional` into one AST node)
+- [x] `random` stdlib (`rand_int`, `rand_float`, `rand_bool`, `rand_choice`, `shuffle`)
 - [ ] `time` stdlib (`now`, `year`, `month`, `day`, etc.)
 - [ ] `process` stdlib (`args`, `exit`, `env`, `cwd`, `exec`, `sleep`, etc.)
 - [ ] tuple type (`(string, int)` etc.)
@@ -46,10 +46,13 @@
 - [ ] refactor stdlib fns to return error values where applicable
 - [ ] lexical addressing
 - [ ] push v0.1.4
+- [x] type checker
+- [x] LSP: hover
+- [x] simple entry points
 
 ## long term
 - [ ] better error messages (did you mean, type hints)
-- [ ] LSP: hover, completions, diagnostics
+- [ ] LSP: completions
 - [ ] structs (named fields, methods)
 - [ ] enums (ADTs)
 - [ ] `match` expression
