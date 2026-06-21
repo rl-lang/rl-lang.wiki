@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## null
+# Null
 
 `null` represents the absence of a value also functions that return nothing implicitly return null
 
