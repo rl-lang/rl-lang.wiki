@@ -30,7 +30,6 @@ cargo install rl-lang
 ```
 
 ## Usage
-
 ```bash
 rl run <file.rl>   # run a source file
 rl repl            # start the TUI REPL
@@ -58,7 +57,7 @@ rl new <name>      # create a new project
 | [[Imports]] | Importing from stdlib and local files |
 | [[Comments]] | Single-line comments |
 | [[Null]] | The null value |
-| [[Entry-Points]] | Entry points |
+| [[Entry-Points]] | Script entry points: top-level execution, `fn main()`, and `!#[entry]` |
 
 ---
 
@@ -66,16 +65,15 @@ rl new <name>      # create a new project
 
 | Page | Description |
 |------|-------------|
-| [[std-display]] | `len` |
 | [[std-io]] | `input`, `input(prompt)`, `print`, `println` |
 | [[std-math]] | Math functions: trig, log, rounding, primes, etc. |
 | [[std-math-consts]] | Math constants: `PI()`, `E()`, `PHI()`, `TAU()`, etc. |
-| [[std-array]] | Array manipulation: push, pop, sort, slice, etc. |
+| [[std-array]] | Array manipulation: len, push, pop, sort, slice, etc. |
 | [[std-str]] | String manipulation: split, join, trim, replace, etc. |
 | [[std-types]] | Type conversion and inspection: `to_int`, `is_bool`, etc. |
-| [[std-path]] | Path std |
-| [[std-fs]] | Fs std |
-| [[std-random]] | random std |
+| [[std-path]] | Path manipulation: join, extension, basename, etc. |
+| [[std-fs]] | Filesystem operations: copy, move, mkdir, list_dir, etc. |
+| [[std-random]] | Random generation: ints, floats, bools, dice, shuffle, etc. |
 
 ---
 
