@@ -1,10 +1,11 @@
 ## rl wiki
 
+- [[Home]]
+
 **Tutorial**
 - [[Tutorial]]
 
 **Language**
-- [[Home]]
 - [[Types]]
 - [[Variables]]
 - [[Constants]]
