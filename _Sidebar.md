@@ -2,10 +2,36 @@
 
 - [[Home]]
 
-**Tutorial**
-- [[Tutorial]]
+<details>
+<summary><b>Tutorial</b></summary>
 
-**Language**
+- [[Tutorial]]
+- [[Tutorial-Comments]]
+- [[Tutorial-Variables]]
+- [[Tutorial-Constants]]
+- [[Tutorial-Types]]
+- [[Tutorial-Arrays]]
+- [[Tutorial-Operators]]
+- [[Tutorial-Control-Flow]]
+- [[Tutorial-For-Loops]]
+- [[Tutorial-Functions]]
+- [[Tutorial-Lambdas]]
+- [[Tutorial-Null]]
+- [[Tutorial-Imports]]
+- [[Tutorial-Entry-Points]]
+- [[Tutorial-Std-Math]]
+- [[Tutorial-Std-Array]]
+- [[Tutorial-Std-Str]]
+- [[Tutorial-Std-Io]]
+- [[Tutorial-Std-Path]]
+- [[Tutorial-Std-Fs]]
+- [[Tutorial-Std-Random]]
+
+</details>
+
+<details>
+<summary><b>Language</b></summary>
+
 - [[Types]]
 - [[Variables]]
 - [[Constants]]
@@ -20,7 +46,11 @@
 - [[Null]]
 - [[Entry-Points]]
 
-**Standard Library**
+</details>
+
+<details>
+<summary><b>Standard Library</b></summary>
+
 - [[std-display]]
 - [[std-io]]
 - [[std-math]]
@@ -32,5 +62,6 @@
 - [[std-fs]]
 - [[std-random]]
 
-**Road Map**
+</details>
+
 - [[roadmap]]
