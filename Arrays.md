@@ -1,6 +1,4 @@
-# rl concepts reference
-
-## arrays
+# Arrays
 
 declare a mutable array with `dec arr[<type>] <name> = [<items>]`
 
