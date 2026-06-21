@@ -49,6 +49,7 @@
 - [x] type checker
 - [x] LSP: hover
 - [x] simple entry points
+- [x] tutorial
 
 ## long term
 - [ ] better error messages (did you mean, type hints)
